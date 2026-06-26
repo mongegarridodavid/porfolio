@@ -12,15 +12,15 @@ const PROYECTOS = [
     color: "#00f5d4",
     icono: Landmark,
     imagenes: [
-      "/projects/tpv/tpv1-2.png",
-      "/projects/tpv/tpv2-2.png",
-      "/projects/tpv/tpv3-2.png",
-      "/projects/tpv/tpv4-2.png",
-      "/projects/tpv/tpv5-2.png",
-      "/projects/tpv/tpv6.png",
-      "/projects/tpv/tpv7.png",
-      "/projects/tpv/tpv8.png",
-      "/projects/tpv/tpv9.png"
+      "/projects/tpv/tpv1-2-3.png",
+      "/projects/tpv/tpv2-2-3.png",
+      "/projects/tpv/tpv3-2-3.png",
+      "/projects/tpv/tpv4-2-3.png",
+      "/projects/tpv/tpv5-2-3.png",
+      "/projects/tpv/tpv6-3.png",
+      "/projects/tpv/tpv7-3.png",
+      "/projects/tpv/tpv8-3.png",
+      "/projects/tpv/tpv9-3.png"
     ],
   },
   {
@@ -65,21 +65,21 @@ const PROYECTOS = [
     color: "#00e5ff",
     icono: Database,
     imagenes: [
-      "/projects/doc/doc1.png",
-      "/projects/doc/doc2.png",
-      "/projects/doc/doc3.png",
-      "/projects/doc/doc4.png",
-      "/projects/doc/doc5.png",
-      "/projects/doc/doc6.png",
-      "/projects/doc/doc7.png",
-      "/projects/doc/doc8.png",
-      "/projects/doc/doc9.png",
-      "/projects/doc/doc10.png",
-      "/projects/doc/doc11.png",
-      "/projects/doc/doc12.png",
-      "/projects/doc/doc13.png",
-      "/projects/doc/doc15.png",
-      "/projects/doc/doc16.png"
+      "/projects/doc/doc1-2.png",
+      "/projects/doc/doc2-2.png",
+      "/projects/doc/doc3-2.png",
+      "/projects/doc/doc4-2.png",
+      "/projects/doc/doc5-2.png",
+      "/projects/doc/doc6-2.png",
+      "/projects/doc/doc7-2.png",
+      "/projects/doc/doc8-2.png",
+      "/projects/doc/doc9-2.png",
+      "/projects/doc/doc10-2.png",
+      "/projects/doc/doc11-2.png",
+      "/projects/doc/doc12-2.png",
+      "/projects/doc/doc13-2.png",
+      "/projects/doc/doc15-2.png",
+      "/projects/doc/doc16-2.png"
     ],
   },
   {
@@ -90,12 +90,12 @@ const PROYECTOS = [
     color: "#00f5d4",
     icono: MailCheck,
     imagenes: [
-      "/projects/vis/vis1.png",
-      "/projects/vis/vis2.png",
-      "/projects/vis/vis3.png",
-      "/projects/vis/vis4.png",
-      "/projects/vis/vis5.png",
-      "/projects/vis/vis6.png"
+      "/projects/vis/vis1-2.png",
+      "/projects/vis/vis2-2.png",
+      "/projects/vis/vis3-2.png",
+      "/projects/vis/vis4-2.png",
+      "/projects/vis/vis5-2.png",
+      "/projects/vis/vis6-2.png"
     ],
   },
   {
@@ -107,13 +107,13 @@ const PROYECTOS = [
     icono: Wrench,
     imagenes: [
       "/projects/gis/gis2-2.png",
-      "/projects/gis/gis3-2.png",
-      "/projects/gis/gis4-2.jpeg",
-      "/projects/gis/gis5-2.jpeg",
-      "/projects/gis/gis6-2.jpeg",
-      "/projects/gis/gis7-2.jpeg",
-      "/projects/gis/gis8-2.jpeg",
-      "/projects/gis/gis9-2.jpeg"
+      "/projects/gis/gis3-2-3.png",
+      "/projects/gis/gis4-2-3.png",
+      "/projects/gis/gis5-2-3.png",
+      "/projects/gis/gis6-2-3.png",
+      "/projects/gis/gis7-2-3.png",
+      "/projects/gis/gis8-2-3.png",
+      "/projects/gis/gis9-2-3.png"
     ],
   },
   {
@@ -124,10 +124,10 @@ const PROYECTOS = [
     color: "#00e5ff",
     icono: BarChart3,
     imagenes: [
-      "/projects/sin/sin3.png",
-      "/projects/sin/sin1.png",
-      "/projects/sin/sin2.png",
-      "/projects/sin/sin4.png",
+      "/projects/sin/sin3-2.png",
+      "/projects/sin/sin1-2.png",
+      "/projects/sin/sin2-2.png",
+      "/projects/sin/sin4-2.png",
     ],
   },
   {
@@ -138,11 +138,11 @@ const PROYECTOS = [
     color: "#00f5d4",
     icono: Landmark,
     imagenes: [
-      "/projects/ac/ac1.png",
+      "/projects/ac/ac1-2.png",
       "/projects/ac/ac2.png",
-      "/projects/ac/ac3.png",
-      "/projects/ac/ac6.png",
-      "/projects/ac/ac4.png",
+      "/projects/ac/ac3-2.png",
+      "/projects/ac/ac6-2.png",
+      "/projects/ac/ac4-2.png",
     ],
   },
   {
@@ -153,12 +153,12 @@ const PROYECTOS = [
     color: "#9333ea",
     icono: ShieldCheck,
     imagenes: [
-      "/projects/ojo/gis1.png",
-      "/projects/ojo/gis6.png",
-      "/projects/ojo/gis2.png",
-      "/projects/ojo/gis3.png",
-      "/projects/ojo/gis4.png",
-      "/projects/ojo/gis5.png"
+      "/projects/ojo/gis1-2.png",
+      "/projects/ojo/gis6-2.png",
+      "/projects/ojo/gis2-2.png",
+      "/projects/ojo/gis3-2.png",
+      "/projects/ojo/gis4-2.png",
+      "/projects/ojo/gis5-2.png"
     ],
   },
   {
@@ -171,7 +171,7 @@ const PROYECTOS = [
     imagenes: [
       "/projects/fl/fl2-2.png",
       "/projects/fl/fl1-2.png",
-      "/projects/tpv/tpv9.png"
+      "/projects/tpv/tpv9-3.png"
     ],
   }
 ]
